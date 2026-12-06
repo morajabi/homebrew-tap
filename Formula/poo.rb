@@ -1,4 +1,4 @@
-# Generated from packaging/homebrew in morajabi/poo for v0.1.21. Do not edit here.
+# Generated from packaging/homebrew in morajabi/poo for v0.1.22. Do not edit here.
 class Poo < Formula
   desc "Safely free disk space eaten by dev builds, worktrees, caches and simulators"
   homepage "https://github.com/morajabi/poo"
@@ -6,23 +6,23 @@ class Poo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/morajabi/poo/releases/download/v0.1.21/poo-aarch64-apple-darwin.tar.gz"
-      sha256 "59f7cdcb62debd5e820aa731a16eeb7b98ce63022b3ad7df7a6a5a387a2129b5"
+      url "https://github.com/morajabi/poo/releases/download/v0.1.22/poo-aarch64-apple-darwin.tar.gz"
+      sha256 "2273fdd3a053c906c80b6dc27ac3c15e7275aaa39d888298bdbc7d6433cd02c1"
     end
     on_intel do
-      url "https://github.com/morajabi/poo/releases/download/v0.1.21/poo-x86_64-apple-darwin.tar.gz"
-      sha256 "6902b3af0714a77b9b31d0ef2b844ed3bc1bbe4c84f599242f4167d93137b3e2"
+      url "https://github.com/morajabi/poo/releases/download/v0.1.22/poo-x86_64-apple-darwin.tar.gz"
+      sha256 "5977db91b968aca130b58da54ceaf75a9523bfe0f8d3bee8720cee4c44058c50"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/morajabi/poo/releases/download/v0.1.21/poo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4ff44306d7c586835c1369db05845d2b14083da4b49a7417a77c8433e3bed48a"
+      url "https://github.com/morajabi/poo/releases/download/v0.1.22/poo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "76a35035dde61009744beb8cceb59b8cac71a2aee37a9e8e3d39f176feb9a25f"
     end
     on_intel do
-      url "https://github.com/morajabi/poo/releases/download/v0.1.21/poo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e2b15d7ee3b5ca187a69440be3d3a26f4020ab535ce8ecc8309ea2ffd6c1216"
+      url "https://github.com/morajabi/poo/releases/download/v0.1.22/poo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c08bbf8b5afabc0ad265a174718a1c692a0f0188fd7872f043263731fbca1d81"
     end
   end
 
