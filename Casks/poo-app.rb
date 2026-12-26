@@ -1,7 +1,7 @@
-# Generated from packaging/homebrew in morajabi/poo for v0.1.29. Do not edit here.
+# Generated from packaging/homebrew in morajabi/poo for v0.1.30. Do not edit here.
 cask "poo-app" do
-  version "0.1.29"
-  sha256 "040039250c7748b458d3f25512e20e51cbd958390977378e30544a91bb78f0b1"
+  version "0.1.30"
+  sha256 "4341ca647085457e2eb5f6849f6c9df46696375031082c4783af22fc4054cc04"
 
   url "https://github.com/morajabi/poo/releases/download/v#{version}/Poo.app.zip"
   name "Poo"
